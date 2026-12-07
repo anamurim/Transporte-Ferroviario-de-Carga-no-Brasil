@@ -13,7 +13,7 @@
 **3.** Na EFC, as cargas que têm origem no Pará possuem um volume médio de toneladas (TU) significativamente maior do que as cargas que têm origem no Maranhão?
 
 ## **Principais Conclusões**
--As ferrovias EFC, MRS e EFVM reunem 80,98% do volume nacional de transporte de cargas no Brail e Minas Gerais e Pará somam 79,67% dos estados onde as cargas são originadas.
+- As ferrovias EFC, MRS e EFVM reunem 80,98% do volume nacional de transporte de cargas no Brail e Minas Gerais e Pará somam 79,67% dos estados onde as cargas são originadas.
 - Na Estrada de Ferro Carajás (EFC), principal corredor em toneladas úteis (2,92 bilhões de TU), o minério de ferro é a principal mercadoria transportada, representando 97,28% de todo o volume transportado frente a apenas 2,72% das demais mercadorias somadas.
 - O teste *t* de Welch confirmou estatisticamente ($t = 20,50$; $p = 1,36 X 10^{-84}$) que o volume médio das cargas originadas no Pará (1.502.702 TU) é significativamente superior ao das originadas no Maranhão (21.444 TU), o que evidencia que a dinâmica operacional e econômica da EFC é estruturada essencialmente pelo escoamento mineral de larga escala a partir do Pará rumo aos terminais portuários maranhenses.
 
