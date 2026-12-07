@@ -61,7 +61,7 @@
 (ou simplesmente `dados_ferro_limpo_original.csv`, dependendo de onde o upload for feito).
 
 **Opção B: Carregar o CSV direto do GitHub** (Recomendada se for usar várias vezes)
-1. No GitHub, navegue até o arquivo CSV, clique no botão "Raw" e copie a URL [URL](https://raw.githubusercontent.com/anamurim/Transporte-Ferroviario-de-Carga-no-Brasil/refs/heads/main/transporte_cargas.ipynb).
+1. No GitHub, navegue até o arquivo CSV, clique no botão "Raw" e copie a URL [transporte_cargas.ipynb](https://raw.githubusercontent.com/anamurim/Transporte-Ferroviario-de-Carga-no-Brasil/refs/heads/main/transporte_cargas.ipynb).
 
 2. No notebook do Colab, altere a linha do ARQUIVO_DADOS para essa URL:
     ARQUIVO_DADOS = 'https://raw.githubusercontent.com/seu-usuario/seu-repo/main/caminho/para/dados_ferro_limpo_original.csv'
