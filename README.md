@@ -64,8 +64,7 @@
 1. No GitHub, navegue até o arquivo CSV, clique no botão "Raw" e copie a URL [transporte_cargas.ipynb](https://raw.githubusercontent.com/anamurim/Transporte-Ferroviario-de-Carga-no-Brasil/refs/heads/main/transporte_cargas.ipynb).
 
 2. No notebook do Colab, altere a linha do ARQUIVO_DADOS para essa URL:
-    ARQUIVO_DADOS = 'https://raw.githubusercontent.com/seu-usuario/seu-repo/main/caminho/para/dados_ferro_limpo_original.csv'
-O Pandas consegue ler CSVs diretamente de URLs como essa.
+    ARQUIVO_DADOS = 'https://raw.githubusercontent.com/seu-usuario/seu-repo/main/caminho/para/dados_ferro_limpo_original.csv'. O Pandas consegue ler CSVs diretamente de URLs como essa.
 
 ### **Passo 3: Executar as células**
 Após garantir que o CSV está acessível:
